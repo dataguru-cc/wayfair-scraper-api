@@ -45,7 +45,7 @@ Get product details from a Wayfair.com product URL, including price, ratings, sp
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/wayfair/products/details`
 - Price: $0.0032 per successful request ($3.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/wayfair-product-details/
 - Documentation: https://dataguru.cc/documentation/wayfair-product-details/
 
@@ -173,7 +173,7 @@ Search Wayfair.com by keyword and get matching products with titles, brands, pri
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/wayfair/products/search`
 - Price: $0.0032 per successful request ($3.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/wayfair-product-search/
 - Documentation: https://dataguru.cc/documentation/wayfair-product-search/
 
